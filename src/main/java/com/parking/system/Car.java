@@ -1,6 +1,7 @@
 package com.parking.system;
 
 // Inheritance
+// testing
 public class Car extends Vehicle {
     private String model;
 
